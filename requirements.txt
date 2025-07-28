@@ -1,5 +1,6 @@
 ultralytics
 streamlit
+cv2
 opencv-python
 Pillow
 numpy
